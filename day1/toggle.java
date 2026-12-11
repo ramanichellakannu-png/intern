@@ -1,3 +1,4 @@
+package day1;
 class toggle{
     public static void main(String[] args) {
 

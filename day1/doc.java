@@ -1,3 +1,4 @@
+package day1;
 /**
  * This class explains Java String.
  * @author Abitha

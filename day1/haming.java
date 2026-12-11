@@ -1,3 +1,4 @@
+package day1;
 class haming {
     public static void main(String[] args) {
 

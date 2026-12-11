@@ -1,3 +1,4 @@
+package day1;
 class uni {
     public static void main(String[] args) {
 

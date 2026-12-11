@@ -1,3 +1,4 @@
+package day1;
 
 class string {
     public static void main(String[] args) {

@@ -1,3 +1,4 @@
+package day1;
 class mask {
     public static void main (String[] args){
         int n = 13;
