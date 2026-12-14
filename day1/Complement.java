@@ -1,4 +1,5 @@
 package day1;
+
 import java.util.Scanner;
 
 class Complement {

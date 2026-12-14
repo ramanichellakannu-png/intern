@@ -1,5 +1,5 @@
-package day1;
-class TwosComplement {
+package day2;
+class twoscomplement {
     public static void main(String[] args) {
         int n = 5;
 
