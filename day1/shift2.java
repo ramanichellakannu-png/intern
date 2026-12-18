@@ -1,5 +1,5 @@
 package day1;
-class Shift {
+class shift2 {
     public static void main(String[] args) {
         int a = 16;
 
